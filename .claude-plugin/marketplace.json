@@ -1,0 +1,14 @@
+{
+  "name": "dak-cloud-marketplace",
+  "description": "Data Agent Kit skills and Google Cloud connectors for claude.ai and Claude Code.",
+  "owner": {
+    "name": "belluru"
+  },
+  "plugins": [
+    {
+      "name": "dak-cloud",
+      "source": "./",
+      "description": "Data engineering skills and remote MCP connectors for Google Cloud: BigQuery, Spanner, AlloyDB, Cloud SQL, Managed Service for Apache Spark, Knowledge Catalog, Cloud Storage, Bigtable, Firestore, Dataform, Managed Airflow, and Dataflow. On claude.ai, sign in from the plugin's Connectors tab. In Claude Code, it uses your gcloud sign-in."
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "name": "dak-cloud",
+  "displayName": "Data Agent Kit (Cloud)",
+  "version": "0.4.0",
+  "description": "Data engineering skills and remote MCP connectors for Google Cloud: BigQuery, Spanner, AlloyDB, Cloud SQL, Managed Service for Apache Spark, Knowledge Catalog, Cloud Storage, Bigtable, Firestore, Dataform, Managed Airflow, and Dataflow. On claude.ai, sign in from the plugin's Connectors tab. In Claude Code, it uses your gcloud sign-in.",
+  "author": {
+    "name": "belluru",
+    "url": "https://github.com/belluru"
+  },
+  "homepage": "https://github.com/belluru/dak-cloud-test",
+  "repository": "https://github.com/belluru/dak-cloud-test",
+  "license": "Apache-2.0",
+  "icon": "./.claude-plugin/icon.png"
+}

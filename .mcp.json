@@ -1,0 +1,69 @@
+{
+  "mcpServers": {
+    "dak-bigquery": {
+      "type": "http",
+      "url": "https://bigquery.googleapis.com/mcp",
+      "headersHelper": "node \"${CLAUDE_PLUGIN_ROOT}/scripts/google-auth-headers.js\""
+    },
+    "dak-spanner": {
+      "type": "http",
+      "url": "https://spanner.googleapis.com/mcp",
+      "headersHelper": "node \"${CLAUDE_PLUGIN_ROOT}/scripts/google-auth-headers.js\""
+    },
+    "dak-alloydb": {
+      "type": "http",
+      "url": "https://alloydb.googleapis.com/mcp",
+      "headersHelper": "node \"${CLAUDE_PLUGIN_ROOT}/scripts/google-auth-headers.js\""
+    },
+    "dak-cloudsql": {
+      "type": "http",
+      "url": "https://sqladmin.googleapis.com/mcp",
+      "headersHelper": "node \"${CLAUDE_PLUGIN_ROOT}/scripts/google-auth-headers.js\""
+    },
+    "dak-spark": {
+      "type": "http",
+      "url": "https://dataproc.googleapis.com/mcp",
+      "headersHelper": "node \"${CLAUDE_PLUGIN_ROOT}/scripts/google-auth-headers.js\""
+    },
+    "dak-kc": {
+      "type": "http",
+      "url": "https://dataplex.googleapis.com/mcp",
+      "headersHelper": "node \"${CLAUDE_PLUGIN_ROOT}/scripts/google-auth-headers.js\""
+    },
+    "dak-gcs": {
+      "type": "http",
+      "url": "https://storage.googleapis.com/storage/mcp",
+      "headersHelper": "node \"${CLAUDE_PLUGIN_ROOT}/scripts/google-auth-headers.js\""
+    },
+    "dak-bigtable": {
+      "type": "http",
+      "url": "https://bigtableadmin.googleapis.com/mcp",
+      "headersHelper": "node \"${CLAUDE_PLUGIN_ROOT}/scripts/google-auth-headers.js\""
+    },
+    "dak-bigtable-data": {
+      "type": "http",
+      "url": "https://bigtable.googleapis.com/mcp",
+      "headersHelper": "node \"${CLAUDE_PLUGIN_ROOT}/scripts/google-auth-headers.js\""
+    },
+    "dak-firestore": {
+      "type": "http",
+      "url": "https://firestore.googleapis.com/mcp",
+      "headersHelper": "node \"${CLAUDE_PLUGIN_ROOT}/scripts/google-auth-headers.js\""
+    },
+    "dak-dataform": {
+      "type": "http",
+      "url": "https://dataform.us-central1.rep.googleapis.com/mcp",
+      "headersHelper": "node \"${CLAUDE_PLUGIN_ROOT}/scripts/google-auth-headers.js\""
+    },
+    "dak-composer": {
+      "type": "http",
+      "url": "https://composer.us-central1.rep.googleapis.com/mcp",
+      "headersHelper": "node \"${CLAUDE_PLUGIN_ROOT}/scripts/google-auth-headers.js\""
+    },
+    "dak-dataflow": {
+      "type": "http",
+      "url": "https://dataflow.us-central1.rep.googleapis.com/mcp",
+      "headersHelper": "node \"${CLAUDE_PLUGIN_ROOT}/scripts/google-auth-headers.js\""
+    }
+  }
+}
